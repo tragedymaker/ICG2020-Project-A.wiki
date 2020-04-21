@@ -29,4 +29,15 @@ NOTE：注意地上的大洞!
 而轉動方面，若放開左右鍵輪子亦會自動回正。  
 ![image](https://github.com/tragedymaker/ICG2020-Project-A/blob/master/img/project1--Code_200421_0007.jpg)
 另外增設了一個剎車鍵"Z"，若按下則可快速減速，相當於瞬間停止。  
-![image](https://github.com/tragedymaker/ICG2020-Project-A/blob/master/img/project1--Code_200421_0006.jpg)
+![image](https://github.com/tragedymaker/ICG2020-Project-A/blob/master/img/project1--Code_200421_0006.jpg)  
+
+### Detection
+與物體接觸時的狀況主要分為兩種：觸發(Trigger)以及碰撞(Collision)
+碰撞的部分，主要在邊界(Edge Collider)以及障礙物(Polygon Collider)，撞到之後車子會變紅並令其停止。  
+![image](https://github.com/tragedymaker/ICG2020-Project-A/blob/master/img/project1--Code_200421_0005.jpg)  
+觸發的部分，主要在偵測車子是否停好以及吃到金幣時的判斷。
+![image](https://github.com/tragedymaker/ICG2020-Project-A/blob/master/img/project1--Code_200421_0004.jpg)  
+
+我們在停車格正中間拉上一塊地板物件，使得整個停車格分為三個部分：進入的黃線A，其餘三個邊的白線B，以及地板C。  
+判斷車子是否停好的依據為(!A && !B && C)，即車子並未接觸四個邊(A,B)，但卻在地板C上。  
+![image](https://github.com/tragedymaker/ICG2020-Project-A/blob/master/img/messageImage_1587473490255.jpg)
