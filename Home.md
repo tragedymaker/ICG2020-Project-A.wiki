@@ -11,3 +11,11 @@
 左鍵：左轉，放開輪子會緩慢回正  
 右鍵：右轉，放開輪子會緩慢回正  
 Z鍵：減速鍵，可以直接迅速減速  
+
+## Mission  
+![image](https://github.com/tragedymaker/ICG2020-Project-A/blob/master/messageImage_1587470020718.jpg)
+1.挑選難易度(需要得到金幣的數量不同)  
+2.完成平行停車  
+3.得到足夠的金幣量與平行停車後解鎖障礙物  
+4.完成倒車入庫  
+NOTE：注意地上的大洞!  
