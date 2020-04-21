@@ -36,13 +36,24 @@ NOTE：注意地上的大洞!
 碰撞的部分，主要在邊界(Edge Collider)以及障礙物(Polygon Collider)，撞到之後車子會變紅並令其停止。  
 ![image](https://github.com/tragedymaker/ICG2020-Project-A/blob/master/img/project1--Code_200421_0005.jpg)  
 觸發的部分，主要在偵測車子是否停好以及吃到金幣時的判斷。
-![image](https://github.com/tragedymaker/ICG2020-Project-A/blob/master/img/project1--Code_200421_0004.jpg)  
 
 我們在停車格正中間拉上一塊地板物件，使得整個停車格分為三個部分：進入的黃線A，其餘三個邊的白線B，以及地板C。  
 白線B另建一個物件Obstacle，其功能與邊界相同，若車子撞到會停止，其中包含一個bool值以記錄車子是否與其接觸。  
 ![image](https://github.com/tragedymaker/ICG2020-Project-A/blob/master/img/Project1--_200421_0002.jpg)  
 黃線A與地板C的部分，另外再建一個物件Enter，功能與Obstacle差不多，撞到不會停止。  
-![image](https://github.com/tragedymaker/ICG2020-Project-A/blob/master/img/Project1--_200421_000!.jpg)  
+![image](https://github.com/tragedymaker/ICG2020-Project-A/blob/master/img/Project1--_200421_0001.jpg)  
 判斷車子是否停好的依據為(!A && !B && C)，即車子並未接觸四個邊(A,B)，但卻在地板C上。  
 待車子停妥後變成灰色，並出現已成功停妥的提示。
 ![image](https://github.com/tragedymaker/ICG2020-Project-A/blob/master/img/messageImage_1587473490255.jpg)
+
+### Extra Credit
+我們另外做了收集金幣的制度以及陷阱的部分  
+
+#### 金幣
+吃到金幣的判斷掛在觸發之下，但壓到黃線等狀況也會引起觸發，因此我們在觸發金幣的部分需先滿足 (!A && !C)，即停車格的觸發真假值為假。
+車子在吃到金幣後會變綠色，同時訊息窗格亦會顯示目前累積的數量。  
+在遊戲一開始時，會詢問玩家遊戲難度，分別為：簡單(8)，中等(10)，困難(12)。玩家可挑選不同個遊戲難度，吃到相對應的金幣數以移除檔在倒車入庫前的障礙物。而滿足障礙除的移除條件另需要成功的平行停車。若選擇困難則必須達成蒐集所有的金幣，包括障礙物間以及陷阱旁的金幣。  
+![image](https://github.com/tragedymaker/ICG2020-Project-A/blob/master/img/project1--Code_200421_0004.jpg)  
+
+#### 陷阱
+陷阱的部分我們在終點前挖了一個大坑，並掛上碰撞的偵測，只要碰觸則會立刻摧毀車子，並結束遊戲。
