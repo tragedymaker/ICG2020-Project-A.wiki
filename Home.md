@@ -1,4 +1,4 @@
 # Project 1
 ## Game Introduction
-![avatar]https://upload.cc/i1/2020/04/21/A7DIF3.jpg
+![avatar]https://upload.cc/i1/2020/04/21/A7DIF3.jpg  
 本遊戲透過操縱車子
