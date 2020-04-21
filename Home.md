@@ -21,6 +21,12 @@ NOTE：注意地上的大洞!
 
 ## Code
 ### Control
+由於我們認為上課所教的原始操作模式有點不易控制，因此我們對控制系統稍微做了改造。  
+行進方向速度的極限值為12，轉動角度最大為35度。    
+在前進或後退時，若放開控制鍵會自動緩慢減速，不會動者恆動，以模擬真實摩擦力的狀況。  
 ![image](https://github.com/tragedymaker/ICG2020-Project-A/blob/master/img/project1--Code_200421_0009.jpg)
 ![image](https://github.com/tragedymaker/ICG2020-Project-A/blob/master/img/project1--Code_200421_0008.jpg)
+而轉動方面，若放開左右鍵輪子亦會自動回正。  
 ![image](https://github.com/tragedymaker/ICG2020-Project-A/blob/master/img/project1--Code_200421_0007.jpg)
+另外增設了一個剎車鍵"Z"，若按下則可快速減速，相當於瞬間停止。  
+![image](https://github.com/tragedymaker/ICG2020-Project-A/blob/master/img/project1--Code_200421_0006.jpg)
