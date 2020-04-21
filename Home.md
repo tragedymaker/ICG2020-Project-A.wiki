@@ -1,6 +1,7 @@
 # Project 1
 ## Game Introduction  
-本遊戲透過操縱車子完成一連串賦予的任務，包含平行停車(Parallel Parking)以及倒車入庫(Reverse Parking)。  
+本遊戲透過操縱車子完成一連串賦予的任務，包含平行停車(Parallel Parking)以及倒車入庫(Reverse Parking)。
+    
 ![image](https://github.com/tragedymaker/ICG2020-Project-A/blob/master/img/messageImage_1587469984471.jpg)  
 
 ### How to control  
