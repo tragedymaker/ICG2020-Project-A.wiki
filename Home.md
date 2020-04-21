@@ -39,5 +39,10 @@ NOTE：注意地上的大洞!
 ![image](https://github.com/tragedymaker/ICG2020-Project-A/blob/master/img/project1--Code_200421_0004.jpg)  
 
 我們在停車格正中間拉上一塊地板物件，使得整個停車格分為三個部分：進入的黃線A，其餘三個邊的白線B，以及地板C。  
+白線B另建一個物件Obstacle，其功能與邊界相同，若車子撞到會停止，其中包含一個bool值以記錄車子是否與其接觸。  
+![image](https://github.com/tragedymaker/ICG2020-Project-A/blob/master/img/Project1--_200421_0002.jpg)  
+黃線A與地板C的部分，另外再建一個物件Enter，功能與Obstacle差不多，撞到不會停止。  
+![image](https://github.com/tragedymaker/ICG2020-Project-A/blob/master/img/Project1--_200421_000!.jpg)  
 判斷車子是否停好的依據為(!A && !B && C)，即車子並未接觸四個邊(A,B)，但卻在地板C上。  
+待車子停妥後變成灰色，並出現已成功停妥的提示。
 ![image](https://github.com/tragedymaker/ICG2020-Project-A/blob/master/img/messageImage_1587473490255.jpg)
